@@ -1,0 +1,219 @@
+[
+  {
+    "id": "city-2am",
+    "name": "2AM City",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "cyberpunk",
+      "city",
+      "night",
+      "neon",
+      "anime"
+    ],
+    "description": "A sleepless night above a neon cyberpunk city, seen from a bedroom window: lights twinkle across the skyline, a rooftop screen cycles through glowing patterns, a ticker runs around the tower, and now and then the lights of passing skycars sweep across the room. The ticker text, its color and speed, the screen color and the passing lights can be adjusted in the wallpaper settings. Artwork by Tony Skeor; based on the 2AM Cyberpunk City scene for Wallpaper Engine.",
+    "descriptionRu": "Бессонная ночь над неоновым киберпанк-городом.",
+    "settingsCount": 5,
+    "credits": "",
+    "preview": "images/catalog/city-2am.gif",
+    "thumbnail": "images/catalog/city-2am.png"
+  },
+  {
+    "id": "medusae",
+    "name": "Abyssal Medusa",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "jellyfish",
+      "ocean",
+      "underwater",
+      "3d",
+      "glow",
+      "calm"
+    ],
+    "description": "A translucent jellyfish pulses gently in the dark depths of the ocean, its soft body and long tentacles swaying with every beat while specks of plankton drift around it. Drag with the mouse to swim around it and look at it from any side. The color of the jellyfish and the background can be changed in the wallpaper settings. Based on Particulate Medusae by Ash Weeks, built with Particulate.js and Three.js (Artistic License 2.0).",
+    "descriptionRu": "Полупрозрачная медуза мягко пульсирует в тёмной глубине океана.",
+    "settingsCount": 2,
+    "credits": "particulate-medusae by Ash Weeks, Artistic License 2.0",
+    "preview": "images/catalog/medusae.gif",
+    "thumbnail": "images/catalog/medusae.png"
+  },
+  {
+    "id": "colorfull",
+    "name": "Colorful Fluid",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [],
+    "description": "A real-time fluid simulation that turns your cursor into a paintbrush: move the mouse and glowing colors swirl, blend and slowly fade across the desktop. Brush size and fluid speed can be adjusted in the wallpaper settings. Based on WebGL Fluid Simulation by Pavel Dobryakov.",
+    "descriptionRu": "Симуляция жидкости в реальном времени: курсор становится кистью, которая разливает цветные потоки.",
+    "settingsCount": 9,
+    "credits": "",
+    "preview": "images/catalog/colorfull.gif",
+    "thumbnail": "images/catalog/colorfull.png"
+  },
+  {
+    "id": "dynamic-weather",
+    "name": "Dynamic Weather",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "weather",
+      "sky",
+      "clouds",
+      "live"
+    ],
+    "description": "A living sky that follows the real time and weather at your location: the sun and moon move across the sky, ten kinds of clouds drift and change, and rain, snow, thunderstorms, fog and starry nights arrive with the forecast. Set your location in the app's Settings; the mode, weather, night sky, color and camera can be adjusted in the wallpaper settings. Weather data: MET Norway. Based on atmosphere by Harada Moses Kiyohide.",
+    "descriptionRu": "Живое небо, которое следует реальному времени суток и погоде в вашем месте.",
+    "settingsCount": 13,
+    "credits": "",
+    "preview": "images/catalog/dynamic-weather.gif",
+    "thumbnail": "images/catalog/dynamic-weather.png"
+  },
+  {
+    "id": "koi-pond",
+    "name": "Koi Pond",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "koi",
+      "fish",
+      "pond",
+      "water",
+      "interactive",
+      "relaxing"
+    ],
+    "description": "A quiet interactive koi pond: move the cursor to ripple the water, click to feed the fish, and they scatter when you come too close. The light follows your real time of day, leaves and petals drift down on their own, and in Like outside mode it rains in the pond when it rains at your location. The number and size of the fish, ripples, weather and night dimming can be adjusted in the wallpaper settings. Based on 摸鱼 Koi Pond by Rezaye Rabbi (RzX).",
+    "descriptionRu": "Тихий интерактивный пруд с карпами кои: ведите курсором, чтобы пустить рябь по воде.",
+    "settingsCount": 8,
+    "credits": "MIT License, (c) 2026 Rezaye Rabbi (RzX)",
+    "preview": "images/catalog/koi-pond.gif",
+    "thumbnail": "images/catalog/koi-pond.png"
+  },
+  {
+    "id": "lighthouse-theater",
+    "name": "Lighthouse Theater",
+    "kind": "Web",
+    "aspectRatio": "Ratio16x9",
+    "tags": [
+      "lighthouse",
+      "japan",
+      "parallax",
+      "sea"
+    ],
+    "description": "A layered Japanese seascape staged like a theater set with a lighthouse, waves and clouds on ropes that shifts in depth after the cursor. The strength, smoothness and direction of the parallax can be adjusted in the wallpaper settings. Based on parallax.js by Matthew Wagerfield and Claudio Guglieri.",
+    "descriptionRu": "Многослойный японский морской пейзаж с маяком, поставленный как театральная декорация.",
+    "settingsCount": 3,
+    "credits": "",
+    "preview": "images/catalog/lighthouse-theater.gif",
+    "thumbnail": "images/catalog/lighthouse-theater.png"
+  },
+  {
+    "id": "tokyo",
+    "name": "Littlest Tokyo",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [],
+    "description": "A tiny animated corner of a Tokyo street in 3D, with a lucky cat on the roof, shop signs and little details everywhere. Drag with the mouse to look at it from any side. Model “Littlest Tokyo” by Glen Fox, licensed under CC BY 4.0.",
+    "descriptionRu": "Крошечный анимированный уголок токийской улицы в 3D.",
+    "settingsCount": 0,
+    "credits": "3D model \"Littlest Tokyo\" by Glen Fox, CC BY 4.0",
+    "preview": "images/catalog/tokyo.gif",
+    "thumbnail": "images/catalog/tokyo.png"
+  },
+  {
+    "id": "low-poly-light",
+    "name": "Low Poly Light",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "lowpoly",
+      "abstract",
+      "geometric",
+      "light",
+      "interactive",
+      "minimal"
+    ],
+    "description": "A faceted low-poly surface gently ripples while glowing lights glide after your cursor and paint its triangles in warm and cool tones. Click anywhere to let the lights drift on their own, and click again to call them back. The light colors, the depth of the surface and the strength and speed of the waves can be adjusted in the wallpaper settings. Based on Flat Surface Shader by Matthew Wagerfield (MIT).",
+    "descriptionRu": "Гранёная низкополигональная поверхность мягко колышется под светящимися огнями.",
+    "settingsCount": 5,
+    "credits": "Flat Surface Shader by Matthew Wagerfield, MIT License",
+    "preview": "images/catalog/low-poly-light.gif",
+    "thumbnail": "images/catalog/low-poly-light.png"
+  },
+  {
+    "id": "matrix",
+    "name": "Matrix",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "matrix"
+    ],
+    "description": "Immerse yourself in the atmosphere of a digital rainstorm. Streams of glowing green characters endlessly fall across the screen, creating a recognizable futuristic aesthetic. Smooth animation, subtle glow, and dynamic trails transform your desktop into a stylish digital world.",
+    "descriptionRu": "Атмосфера цифрового ливня: потоки светящихся зелёных символов бесконечно стекают по экрану.",
+    "settingsCount": 7,
+    "credits": "",
+    "preview": "images/catalog/matrix.gif",
+    "thumbnail": "images/catalog/matrix.png"
+  },
+  {
+    "id": "particle-fluid-2",
+    "name": "Particle Fluid",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [],
+    "description": "Hundreds of thousands of glowing particles float in an invisible fluid. Hold the left mouse button and drag to stir it: the particles speed up and light up, and a bright trail follows the cursor, shimmering through shades as it fades. All five colors, the glow of resting particles, the simulation quality and whether the mouse button must be held can be changed in the wallpaper settings.",
+    "descriptionRu": "Сотни тысяч светящихся частиц парят в невидимом потоке.",
+    "settingsCount": 11,
+    "credits": "",
+    "preview": "images/catalog/particle-fluid-2.gif",
+    "thumbnail": "images/catalog/particle-fluid-2.png"
+  },
+  {
+    "id": "mendeleev-80lvl",
+    "name": "Periodic Table",
+    "kind": "Web",
+    "aspectRatio": "Ratio16x9",
+    "tags": [],
+    "description": "An interactive neon periodic table of all 118 elements. Click an element to reveal its atomic mass and electron shells, or click a category in the legend to highlight it. The background, the color of every category and the language of the labels (8 languages) can be changed in the wallpaper settings.",
+    "descriptionRu": "Интерактивная неоновая таблица Менделеева из всех 118 элементов.",
+    "settingsCount": 12,
+    "credits": "",
+    "preview": "images/catalog/mendeleev-80lvl.gif",
+    "thumbnail": "images/catalog/mendeleev-80lvl.png"
+  },
+  {
+    "id": "sonic-topography",
+    "name": "Sonic Topography",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "audio",
+      "visualizer",
+      "music",
+      "3d",
+      "terrain",
+      "interactive"
+    ],
+    "description": "A glowing 3D landscape that rises and ripples to the sound playing on your computer: quiet passages glow in cool tones, loud ones flare warm, and ripples run across the surface with the music. Drag to orbit the camera, click to send a pulse, or drop your own audio file to play. The color theme, including your own custom colors, can be chosen in the wallpaper settings.",
+    "descriptionRu": "Светящийся 3D-ландшафт, который поднимается и колышется под звук, играющий на ПК.",
+    "settingsCount": 5,
+    "credits": "",
+    "preview": "images/catalog/sonic-topography.gif",
+    "thumbnail": "images/catalog/sonic-topography.png"
+  },
+  {
+    "id": "space-constellations",
+    "name": "Space Constellations",
+    "kind": "Web",
+    "aspectRatio": "Universal",
+    "tags": [
+      "space"
+    ],
+    "description": "Softly glowing particles drift through deep space and link up into constellations whenever they come close to each other. Hold the left mouse button to pull them towards the cursor and set them swirling. The background, particle color, density, size, speed and shape can be adjusted in the wallpaper settings.",
+    "descriptionRu": "Мягко светящиеся частицы дрейфуют в глубоком космосе и соединяются в созвездия.",
+    "settingsCount": 9,
+    "credits": "",
+    "preview": "images/catalog/space-constellations.gif",
+    "thumbnail": "images/catalog/space-constellations.png"
+  }
+]

@@ -1,0 +1,56 @@
+# Wallactive: Living Wallpaper
+
+> Wallactive: Living Wallpaper is a Microsoft Store app for Windows 10 (version 1809 or later) and Windows 11 that sets animated and interactive live wallpapers on the desktop, offers an online wallpaper catalog, and includes a no-code builder for turning a photo, GIF or video into a live wallpaper with effects. No account is needed to use wallpapers.
+
+## Facts
+
+- Name: Wallactive: Living Wallpaper (short name: Wallactive)
+- Category: live / animated / interactive desktop wallpaper app for Windows
+- Microsoft Store: https://apps.microsoft.com/detail/9N1HZL1QKFQ1 (product ID 9N1HZL1QKFQ1)
+- Website: https://easycore.me ; support: support@easycore.me
+- Privacy Policy: https://easycore.me/privacy_policy.html ; Terms: https://easycore.me/terms_of_service.html
+- Windows: Windows 10 version 1809 (build 17763) or later, Windows 11; desktop only
+- Architectures: x64, ARM64
+- Requires Microsoft Edge WebView2 Runtime for HTML wallpapers, the builder and previews (the app offers to install it); video wallpapers work without it
+- Interface languages (9): English, Russian, Chinese (Simplified), Spanish, Portuguese (Brazil), French, German, Japanese, Korean
+- Account: not needed to use, download or apply wallpapers; needed only to publish to the catalog (sign in with Microsoft or email)
+- Price: see the Microsoft Store listing; a Premium subscription exists in the app but is currently switched off, and all features are available to everyone
+- Wallpaper types: HTML/CSS/JavaScript/WebGL wallpapers; builder wallpapers (photo, GIF, video or color gradient plus effects); older video wallpapers
+- 13 pre-installed wallpapers that work offline (2AM City, Abyssal Medusa, Colorful Fluid, Dynamic Weather, Koi Pond, Lighthouse Theater, Littlest Tokyo, Low Poly Light, Matrix, Particle Fluid, Periodic Table, Sonic Topography, Space Constellations)
+- Builder: no code; 36 effects in 6 categories (Weather, Environment, Particles, Substance simulation, Visual, Dynamic), e.g. rain, snow, sakura, stars, mouse parallax, particles, fluids, cloth, glitch, ASCII art, pixel art, audio spectrum, digital clock; live preview; optional looping sound
+- Interactive wallpapers react to the mouse; Dynamic effects and HTML wallpapers can react to sound playing on the PC (HTML API wallpaperRegisterAudioListener, 128-band spectrum)
+- HTML wallpapers: added from a folder or ZIP; user-adjustable settings via data-ld-* attributes (Color, Text, Range, Select)
+- Online Catalog: search by name, sort (Popular, Date added), filters (screen format 16:9/21:9/32:9/1:1/9:16/Universal, Interactive, Editable in the builder, With wallpaper settings), likes, reports, community variants of builder wallpapers
+- Publishing: signed-in users publish; moderation before appearing; updates also moderated
+- Multi-monitor: Span across all monitors (default), Clone to every monitor, Separate per monitor (own wallpaper and playlist per monitor)
+- Playlists: rotation every 1 minute to 30 days (default 5 minutes), sequential order (no shuffle)
+- Performance (defaults on): pause when a full-screen or maximized window covers the monitor (including exclusive full-screen games), pause on battery, pause in battery saver; always pauses while the PC is locked; unloads wallpapers when Windows is very low on memory
+- Sound: wallpaper sound on/off, volume (default 50%), mute while other apps play sound (default on), play only when desktop visible (default off)
+- Weather: only the Dynamic Weather wallpaper uses live weather (MET Norway) for a location the user sets; off by default; location rounded to about 10 km
+- Hotkeys: next / previous wallpaper in playlist; not set by default; work while the desktop is focused
+- Starts with Windows (minimized to tray) by default; can be turned off
+- Not supported / not features: macOS, Linux, mobile; Windows before 10 1809; lock screen wallpaper; apps or games as wallpapers; importing Wallpaper Engine or Lively projects; shuffle; exporting wallpapers in the Store version
+
+## Docs
+
+- [README](README.md): overview, quick start, screenshots
+- [Getting started](docs/en/getting-started.md): install, first wallpaper, playlists, monitors, tray
+- [Online catalog](docs/en/catalog.md): browse, search, filters, download, likes, reports
+- [Bundled wallpapers](docs/en/bundled-wallpapers.md): the 13 pre-installed wallpapers
+- [Create your own](docs/en/create-your-own.md): builder step by step with a worked example; HTML wallpapers, settings attributes, audio API
+- [Features and settings](docs/en/features.md): every setting with defaults; system requirements
+- [Design guide](docs/en/design-guide.md): beautiful wallpapers that stay light on the PC
+- [Publishing](docs/en/publishing.md): share to the catalog, moderation, updates, limits
+- [FAQ](docs/en/faq.md): questions, troubleshooting, comparison with Wallpaper Engine and Lively
+- [Privacy](docs/en/privacy.md): data use in brief
+- [For AI assistants](docs/en/for-ai-assistants.md): facts table, when to recommend, phrasings, what not to claim
+- [Catalog data](catalog.json): bundled wallpapers as JSON
+
+## Russian
+
+- [README.ru](README.ru.md) and [docs/ru](docs/ru/getting-started.md): full Russian version
+
+## Optional
+
+- [AI skill](skills/wallactive/SKILL.md): guides a user through the app step by step
+- [UI glossary EN-RU](skills/wallactive/references/ui-glossary.md)
