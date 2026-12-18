@@ -64,11 +64,21 @@ Full guide: [Getting started](docs/en/getting-started.md).
 
 ## Screenshots
 
+![Main window](images/screenshots/main-window.png)
+
+![Wallpaper builder](images/screenshots/builder.png)
+
+| | | |
+|---|---|---|
+| ![Add effect: Weather](images/screenshots/effects-weather.png) | ![Add effect: Particles](images/screenshots/effects-particles.png) | ![Add effect: Visual](images/screenshots/effects-visual.png) |
+
+![Settings](images/screenshots/settings.png)
+
 ![All 13 pre-installed wallpapers](images/screenshots/showcase-grid.png)
 
 ![Four animated wallpapers](images/screenshots/showcase.gif)
 
-Images are built from the wallpapers' own preview frames ([tools/build_showcase.py](tools/build_showcase.py)).
+The two images above are built from the wallpapers' own preview frames ([tools/build_showcase.py](tools/build_showcase.py)).
 
 ## In one sentence
 

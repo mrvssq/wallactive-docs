@@ -64,11 +64,21 @@ Wallactive ставит живые обои позади значков рабо
 
 ## Скриншоты
 
+![Главное окно](images/screenshots/main-window.png)
+
+![Конструктор обоев](images/screenshots/builder.png)
+
+| | | |
+|---|---|---|
+| ![Добавление эффекта: Weather](images/screenshots/effects-weather.png) | ![Добавление эффекта: Particles](images/screenshots/effects-particles.png) | ![Добавление эффекта: Visual](images/screenshots/effects-visual.png) |
+
+![Настройки](images/screenshots/settings.png)
+
 ![Все 13 предустановленных обоев](images/screenshots/showcase-grid.png)
 
 ![Анимированные обои: четыре примера](images/screenshots/showcase.gif)
 
-Изображения собраны из собственных кадров превью обоев ([tools/build_showcase.py](tools/build_showcase.py)).
+Два изображения выше собраны из собственных кадров превью обоев ([tools/build_showcase.py](tools/build_showcase.py)).
 
 ## В одном предложении
 

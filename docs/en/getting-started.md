@@ -37,6 +37,8 @@ No account is needed to use wallpapers.
 
 ## 3. The main window
 
+![Main window: My Wallpapers with the details panel](../../images/screenshots/main-window.png)
+
 The navigation rail on the left has, from top to bottom:
 
 | Item | What it does |

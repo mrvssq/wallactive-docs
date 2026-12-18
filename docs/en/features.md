@@ -94,6 +94,8 @@ HTML and builder wallpapers need the Microsoft Edge WebView2 Runtime.
 
 ## Performance
 
+![Settings: Performance, Hotkeys, Storage, About](../../images/screenshots/settings.png)
+
 Settings › **Performance** (all on by default):
 
 | Setting | Effect |

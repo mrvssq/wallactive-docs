@@ -39,6 +39,8 @@ Any of these:
 
 ### The builder screen
 
+![Wallpaper builder](../../images/screenshots/builder.png)
+
 - **Center**: a live preview of the real wallpaper. Every change shows up instantly.
 - **Background** section: the base picture, video or color.
 - **Effects** panel: the list of added effects with their settings. **Hide effects panel** / **Show effects panel** collapses it.
@@ -63,6 +65,8 @@ There is no file-size limit in the builder. Large videos still cost disk space a
 Choose 16:9 (default), 21:9, 32:9, 1:1 or 9:16 to match your screen. The preview changes shape accordingly. Ultrawide monitors usually want 21:9 or 32:9.
 
 ### Step 3. Add effects
+
+![Add effect dialog, Weather category](../../images/screenshots/effects-weather.png)
 
 1. Click **Add effect**.
 2. Pick a category on the left: **Weather**, **Environment**, **Particles**, **Substance simulation**, **Visual**, **Dynamic**. Each card shows an animated preview and a description.
