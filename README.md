@@ -78,7 +78,7 @@ Full guide: [Getting started](docs/en/getting-started.md).
 
 ![Four animated wallpapers](images/screenshots/showcase.gif)
 
-The two images above are built from the wallpapers' own preview frames ([tools/build_showcase.py](tools/build_showcase.py)).
+The two images above are built from the wallpapers' own preview frames.
 
 ## In one sentence
 
